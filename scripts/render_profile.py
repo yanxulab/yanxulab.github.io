@@ -212,7 +212,7 @@ def project_demos(profile):
 def home(profile):
     portrait = f'<img class="portrait" src="{url(profile["portrait"])}" alt="{esc(profile["portrait_alt"])}" width="320" height="320">' if profile.get("portrait") else '<div class="hero-note" aria-hidden="true"><span class="note-index">A working notebook</span><div class="tensor-motif"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Build.<br>Measure.<br>Understand.</span></div>'
     timeline_title = "Experience" if profile.get("career") else "Current Focus"
-    scholar_link = f'<span class="section-aside">{link("All Publications ↗", profile["scholar"])}</span>' if profile.get("scholar") else ""
+    scholar_link = f'<span class="section-aside">{link("Google Scholar ↗", profile["scholar"])}</span>' if profile.get("scholar") else ""
     blog_link = f'<span class="section-aside">{link("Visit the Blog ↗", "essays.qmd")}</span>' if profile.get("blog_published") else ""
     blog_section = f'<section class="tech-blog-section" id="tech-blog" aria-labelledby="blog-title"><div class="section-heading"><h2 id="blog-title">Tech Blog</h2>{blog_link}</div>{experiment(home=True)}</section>' if profile.get("blog_published") else ""
     return f"""
@@ -220,7 +220,7 @@ def home(profile):
 <section class="intro" aria-labelledby="intro-name"><h1 id="intro-name">{esc(profile['name'])}</h1><div class="bio">{bio(profile)}</div><div class="intro-profile">{portrait}{socials(profile)}</div></section>
 <section class="career-section" id="experience" aria-labelledby="career-title"><div class="section-heading"><h2 id="career-title">{timeline_title}</h2><span class="section-aside">{link('CV ↗', profile.get('cv_pdf') or 'cv.qmd')}</span></div>{career(profile)}</section>
 {project_demos(profile)}
-<section class="selected-work" id="selected-work" aria-labelledby="work-title"><div class="section-heading"><h2 id="work-title">Selected Publications</h2>{scholar_link}</div>{works(profile)}</section>
+<section class="selected-work" id="selected-work" aria-labelledby="work-title"><div class="section-heading"><h2 id="work-title">Works</h2>{scholar_link}</div>{works(profile)}</section>
 {blog_section}
 </div>
 """
