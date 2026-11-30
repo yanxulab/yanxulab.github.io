@@ -2,7 +2,7 @@
   "name": "Yan Xu",
   "bio": [
     "I am a software engineer at Google working on Gemini multimodal post-training and evaluation, and on Gemini as visual critic to improve image (Nano Banana) and video (Omni) generation through RL.",
-    "Previously at Waymo, I worked on perception foundation models and onboard perception for autonomous driving. I earned my Ph.D. from Carnegie Mellon University under Kris Kitani’s supervision, focusing on 3D human and camera pose estimation."
+    "Previously at Waymo, I worked on perception foundation models and onboard perception for autonomous driving. I earned my Ph.D. from Carnegie Mellon University, advised by Prof. Kris Kitani, focusing on 3D human and camera pose estimation."
   ],
   "bio_links": {
     "Gemini": "https://deepmind.google/models/gemini/",
