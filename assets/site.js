@@ -2,6 +2,61 @@
 (() => {
   "use strict";
 
+  const sectionNav = document.querySelector(".section-nav");
+  if (sectionNav) {
+    const header = document.querySelector("#quarto-header");
+    const items = [...sectionNav.querySelectorAll('a[href^="#"]')].map(anchor => ({
+      anchor,
+      section: document.getElementById(anchor.hash.slice(1)),
+    })).filter(item => item.section);
+    let scheduled = false;
+    function updateSections() {
+      scheduled = false;
+      const headerHeight = header?.getBoundingClientRect().height || 0;
+      const navHeight = getComputedStyle(sectionNav).position === "fixed" ? 0 : sectionNav.getBoundingClientRect().height;
+      document.documentElement.style.setProperty("--site-header-height", `${headerHeight}px`);
+      document.documentElement.style.setProperty("--section-nav-height", `${navHeight}px`);
+      let active = items[0];
+      for (const item of items) {
+        if (item.section.getBoundingClientRect().top <= headerHeight + navHeight + 32) active = item;
+      }
+      if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) active = items.at(-1);
+      for (const item of items) {
+        if (item === active) item.anchor.setAttribute("aria-current", "location");
+        else item.anchor.removeAttribute("aria-current");
+      }
+    }
+    function scheduleSections() {
+      if (!scheduled) {
+        scheduled = true;
+        requestAnimationFrame(updateSections);
+      }
+    }
+    sectionNav.addEventListener("click", event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const anchor = event.target.closest("a");
+      const item = items.find(item => item.anchor === anchor);
+      if (!item) return;
+      event.preventDefault();
+      if (location.hash !== anchor.hash) history.pushState(null, "", anchor.hash);
+      item.section.scrollIntoView({
+        block: "start",
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+      });
+      scheduleSections();
+    });
+    window.addEventListener("scroll", scheduleSections, {passive: true});
+    window.addEventListener("resize", scheduleSections);
+    window.addEventListener("hashchange", scheduleSections);
+    if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(scheduleSections);
+      observer.observe(sectionNav);
+      if (header) observer.observe(header);
+    }
+    document.fonts?.ready.then(scheduleSections);
+    updateSections();
+  }
+
   for (const demo of document.querySelectorAll("[data-temperature-demo]")) {
     const slider = demo.querySelector("input[type='range']");
     const output = demo.querySelector("output");
