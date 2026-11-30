@@ -1,6 +1,6 @@
 ---
 title: "Yan Xu"
-pagetitle: "Yan Xu"
+pagetitle: "About"
 description: "Yan Xu — multimodal AI at Google, with work on Gemini video post-training, visual reward models, and evaluation."
 page-layout: full
 body-classes: home-page
