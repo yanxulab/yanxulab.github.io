@@ -19,7 +19,7 @@ project:
     - notebooks/*.ipynb
 
 website:
-  title: "Yan Xu"
+  title: "Yan Xu 徐岩"
   site-url: "https://yanxu.io"
   description: "Yan Xu — multimodal AI at Google, with work on Gemini video post-training, visual reward models, and evaluation."
   open-graph: true
