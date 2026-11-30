@@ -4,7 +4,7 @@ Yan Xu’s personal website: selected research, visual experiments, and technica
 
 The homepage follows Bio, Recent Work, Experience, Demo, Selected Publications, and Tech Blog. Recent Work highlights individual contributions to model development; large project videos show results before the publication list. Blog content is currently marked Under Development.
 
-The homepage, navigation, and footer share a 1100px maximum width. Desktop bio text is 21px, Recent Work is about 19px, Experience is 18px, and publication metadata is 16px. Inner text columns expand with the page; mobile layouts retain readable type and stack media and text. Blog and CV reading pages keep their narrower 720px measure.
+The homepage, navigation, and footer share a 1240px maximum width. Desktop bio text is 23px, Recent Work is about 21px, Experience is 20px, and publication metadata is 18px. Inner text columns expand with the page; mobile layouts retain readable type and stack media and text. Blog and CV reading pages keep their narrower 720px measure.
 
 ## Preview and publish
 
@@ -131,7 +131,8 @@ Existing article URLs are preserved. Their source outlines remain directly acces
 - `assets/favicon.svg`: the dark-navy tab icon with a white Y; the previous YX variant is retained in `assets/favicon-yx.svg`.
 - `scripts/render_profile.py`: generates static HTML from the profile data.
 - `assets/portrait-original.jpg`: the original photo migrated from the supplied [CMU website](https://www.cs.cmu.edu/~yxu2/), preserved unchanged.
-- `assets/portrait-headshot.jpg`: a closer head-and-shoulders version used by the site; [editing details](docs/portrait-edit.md).
+- `assets/portrait-scholar.jpg`: the current portrait, downloaded unchanged from the public Google Scholar profile photo.
+- `assets/portrait-headshot.jpg`: the previous outdoor head-and-shoulders version, retained separately; [portrait sources and editing details](docs/portrait-edit.md).
 - `assets/research-*`: paper figures, including the supplied CamRM overview, the official Co-Director pipeline, and figures migrated from the CMU website. [Figure sources](docs/research-assets.md).
 - `notebooks/`: experiments; the Day 1 tokenizer notebook is linked from the blog.
 
