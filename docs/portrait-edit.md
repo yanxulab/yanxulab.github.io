@@ -2,16 +2,16 @@
 
 - Original: `assets/portrait-original.jpg`, renamed from `assets/portrait.jpg` without modifying its bytes.
 - Original SHA-256: `8078eb1933f954d9100325f24e7ab75517180c01bdb2716b5dd6b610129f3b17`.
-- Previous outdoor website version: `assets/portrait-headshot.jpg`, retained separately.
+- Current website version: `assets/portrait-headshot.jpg`, shown with a circular CSS mask.
 - Method: built-in imagegen editing, then JPEG encoding at quality 85 for the website. The edited version is separate from the source photograph.
 
-## Current Scholar portrait
+## Archived Scholar portrait
 
-- Website version: `assets/portrait-scholar.jpg`.
+- Archived version: `assets/portrait-scholar.jpg`.
 - Source: [the public Google Scholar profile photo](https://scholar.googleusercontent.com/citations?view_op=view_photo&user=U_R0PWEAAAAJ&citpid=1), retrieved November 29, 2026.
 - Original dimensions: 128 × 128 pixels, JPEG. Stored without editing or re-encoding; the circular mask is CSS only.
-- A thin neutral border and pale-gray CSS frame separate the white portrait background from the white page.
-- The original outdoor photo and its earlier crop remain available in `assets/`.
+- The temporary Scholar version used a thin neutral border and pale-gray CSS frame. The current outdoor portrait uses the circular mask without that frame.
+- All three portrait files remain available in `assets/`.
 
 ## Archived outdoor crop: Imagegen prompt
 

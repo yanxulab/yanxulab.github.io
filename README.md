@@ -131,8 +131,8 @@ Existing article URLs are preserved. Their source outlines remain directly acces
 - `assets/favicon.svg`: the dark-navy tab icon with a white Y; the previous YX variant is retained in `assets/favicon-yx.svg`.
 - `scripts/render_profile.py`: generates static HTML from the profile data.
 - `assets/portrait-original.jpg`: the original photo migrated from the supplied [CMU website](https://www.cs.cmu.edu/~yxu2/), preserved unchanged.
-- `assets/portrait-scholar.jpg`: the current portrait, downloaded unchanged from the public Google Scholar profile photo.
-- `assets/portrait-headshot.jpg`: the previous outdoor head-and-shoulders version, retained separately; [portrait sources and editing details](docs/portrait-edit.md).
+- `assets/portrait-headshot.jpg`: the current outdoor head-and-shoulders portrait; [portrait sources and editing details](docs/portrait-edit.md).
+- `assets/portrait-scholar.jpg`: the previous Scholar portrait, downloaded unchanged and retained separately.
 - `assets/research-*`: paper figures, including the supplied CamRM overview, the official Co-Director pipeline, and figures migrated from the CMU website. [Figure sources](docs/research-assets.md).
 - `notebooks/`: experiments; the Day 1 tokenizer notebook is linked from the blog.
 

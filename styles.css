@@ -74,7 +74,7 @@ a.social-icon:hover { color: var(--link-hover); }
 .tensor-motif i { height: 18px; background: #dae4d4; border-radius: 2px; }
 .tensor-motif i:nth-child(3n + 2) { background: #a9be9f; }
 .tensor-motif i:nth-child(3n) { background: #64835f; }
-.portrait { display: block; flex-shrink: 0; width: 220px; height: 220px; aspect-ratio: 1; object-fit: cover; object-position: center; border: 1px solid #b9c3cf; padding: 6px; background: #f2f4f7; border-radius: 50%; }
+.portrait { display: block; flex-shrink: 0; width: 220px; height: 220px; aspect-ratio: 1; object-fit: cover; object-position: 50% 40%; border-radius: 50%; }
 /* Career timeline. */
 .section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding-top: 22px; border-top: 1px solid var(--rule); margin-bottom: 20px; }
 .section-heading h2 { font-family: var(--sans); font-weight: 650; font-size: 36px; letter-spacing: -.7px; line-height: 1.3; margin: 0; }
@@ -314,7 +314,7 @@ pre, code { font-family: var(--mono); }
   .intro-profile .social-icon { width: 24px; height: 24px; flex-basis: 24px; }
   .intro-profile .social-icon svg { width: 18px; height: 18px; }
   .hero-note { display: none; }
-  .portrait { width: 96px; height: 96px; margin: 0; padding: 3px; }
+  .portrait { width: 96px; height: 96px; margin: 0; }
   .intro .bio { grid-row: 3; font-size: 20px; }
   .section-heading { padding-top: 23px; margin-bottom: 23px; }
   .section-heading h2 { font-size: 32px; }

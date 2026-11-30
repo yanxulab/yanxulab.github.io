@@ -7,8 +7,8 @@
   "bio_links": {
     "Kris Kitani": "https://kriskitani.github.io/"
   },
-  "portrait": "assets/portrait-scholar.jpg",
-  "portrait_alt": "Yan Xu, portrait from Google Scholar",
+  "portrait": "assets/portrait-headshot.jpg",
+  "portrait_alt": "Yan Xu, head-and-shoulders portrait",
   "email": "xuyan.efg@gmail.com",
   "scholar": "https://scholar.google.com/citations?user=U_R0PWEAAAAJ&hl=en",
   "github": "https://github.com/yanxulab/UncaliPose",
