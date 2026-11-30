@@ -129,7 +129,7 @@ Existing article URLs are preserved. Their source outlines remain directly acces
 - `styles.css`: shared design, responsive layouts, and article typography.
 - `assets/site.js`: the interactive temperature demonstration.
 - `assets/figure-viewer.js`: accessible figure previews with zoom and keyboard controls.
-- `assets/favicon-globe.svg`: the gray globe tab icon. The previous dark-navy Y and YX icons are retained in `assets/favicon.svg` and `assets/favicon-yx.svg`.
+- No custom favicon is configured, so the browser supplies its default tab icon. Previous globe, Y, and YX designs are retained in `assets/favicon-globe.svg`, `assets/favicon.svg`, and `assets/favicon-yx.svg`.
 - `scripts/render_profile.py`: generates static HTML from the profile data.
 - `assets/portrait-original.jpg`: the original photo migrated from the supplied [CMU website](https://www.cs.cmu.edu/~yxu2/), preserved unchanged.
 - `assets/portrait-headshot.jpg`: the current outdoor head-and-shoulders portrait; [portrait sources and editing details](docs/portrait-edit.md).

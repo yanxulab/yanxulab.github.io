@@ -22,7 +22,6 @@ website:
   title: "Yan Xu"
   site-url: "https://yanxu.io"
   description: "Yan Xu — multimodal AI at Google, with work on Gemini video post-training, visual reward models, and evaluation."
-  favicon: assets/favicon-globe.svg
   open-graph: true
   twitter-card: true
   search: false
