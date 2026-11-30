@@ -1,8 +1,8 @@
 {
   "name": "Yan Xu",
   "bio": [
-    "Yan Xu works on multimodal AI at Google. He focuses on Gemini post-training for long-context video understanding and on training Gemini as a multimodal judge to guide reinforcement learning for Nano Banana and Gemini Omni.",
-    "Previously at Waymo, he worked on perception foundation models and onboard perception systems for autonomous driving. He received his Ph.D. in Electrical and Computer Engineering from Carnegie Mellon University, advised by Kris Kitani, where he studied in-the-wild 3D human pose estimation."
+    "Yan Xu works on multimodal AI at Google. He develops post-training methods and visual reward models for multimodal understanding and generation, with contributions to Gemini video capabilities, Nano Banana image generation, and Gemini Omni.",
+    "Previously at Waymo, he worked on perception foundation models and onboard perception systems for autonomous driving. He received his Ph.D. in Electrical and Computer Engineering from Carnegie Mellon University, advised by Kris Kitani, where he studied joint 3D human pose estimation and camera calibration."
   ],
   "bio_links": {
     "Kris Kitani": "https://kriskitani.github.io/"
@@ -16,6 +16,26 @@
   "linkedin": "https://www.linkedin.com/in/yan-xu-495406a6/",
   "cv_pdf": "https://drive.google.com/file/d/1QIUxPINKNxTQX0JVOabTScNfoQfPyNxq/view?usp=sharing",
   "blog_published": false,
+  "recent_work": [
+    {
+      "title": "Gemini",
+      "years": "2025–2026",
+      "url": "https://deepmind.google/models/gemini/",
+      "contribution": "Developed SFT and RL post-training recipes for video understanding, including long-form temporal localization. Built high-FPS and multi-task evaluations used to assess model capabilities and release readiness."
+    },
+    {
+      "title": "Nano Banana",
+      "years": "2026",
+      "url": "https://deepmind.google/models/gemini-image/",
+      "contribution": "Contributed to visual reward models for image-generation RL, with work on training-data curation, checkpoint merging, and model selection."
+    },
+    {
+      "title": "Gemini Omni",
+      "years": "2026",
+      "url": "https://deepmind.google/models/gemini-omni/",
+      "contribution": "Led CamRM, a camera-motion critic grounded in optical flow and global motion. The work was incorporated into Gemini Omni reward-model training."
+    }
+  ],
   "project_demos": [
     {
       "title": "Prompt-to-Ad Generation",
@@ -58,9 +78,9 @@
     {
       "years": "2025–",
       "organization": "Google",
-      "title": "Software Engineer · Machine Learning",
-      "description": "I work on Gemini post-training for long-context video understanding, evaluation for enterprise customer applications, and multimodal judging for generative models.",
-      "impact": "My work supports Gemini multimodal launches and provides reward signals for training Nano Banana and Gemini Omni through RL post-training.",
+      "title": "Senior Software Engineer · Cloud AI",
+      "description": "I develop Gemini video post-training recipes and benchmarks, alongside visual critics and reward models for image and video generation.",
+      "impact": "My work supports Gemini multimodal launches and contributes to reward-model training for Nano Banana and Gemini Omni.",
       "impact_links": {
         "Gemini multimodal launches": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
       },
@@ -69,19 +89,19 @@
     {
       "years": "2022–2025",
       "organization": "Waymo",
-      "title": "Software Engineer · Machine Learning",
-      "description": "I worked on perception foundation models and Transformer-based onboard detectors, using auto-labeling for iterative data refinement and model training.",
+      "title": "Software Engineer · Perception",
+      "description": "I worked on perception foundation models and Transformer-based onboard detectors, using auto-labeling and targeted data curation to improve training data.",
       "description_links": {
         "perception foundation models": "https://waymo.com/blog/2024/10/ai-and-ml-at-waymo/"
       },
-      "impact": "My work improved pedestrian and vehicle detection in challenging driving scenarios, including freeway driving, and supported fleet-wide deployment.",
+      "impact": "My work improved pedestrian and vehicle detection in challenging driving conditions and supported fleet-wide deployment.",
       "url": "https://waymo.com/"
     },
     {
       "years": "2016–2022",
       "organization": "Carnegie Mellon University",
       "title": "Ph.D. · Computer Vision & Machine Learning",
-      "description": "My Ph.D. research focused on joint 3D human pose estimation and camera calibration, using person re-identification and multi-view geometry.",
+      "description": "My Ph.D. research combined person re-identification, multi-view geometry, and optimization for joint 3D human pose estimation and camera calibration.",
       "impact": "My thesis focused on extending multi-person 3D pose estimation to uncalibrated camera networks beyond controlled laboratory settings.",
       "impact_links": {
         "My thesis": "https://www.proquest.com/openview/d88a6415df2d38682018c44d88d0b151/1?pq-origsite=gscholar&cbl=18750&diss=y"
@@ -97,6 +117,7 @@
       "status": "Under Review",
       "title": "CamRM: Motion-grounded rating for camera-motion control",
       "paper_title": "CamRM: Towards Reliable Camera-Motion Control in Video Generation with Motion-Grounded Rating Models",
+      "authors": "Yuexi Du, Yan Xu, Ye Jin, Yizhong Liang, Bing Wang, Jiaqi Pan, Nicha Dvornek, Ning Zhou",
       "summary": "Uses motion-grounded ratings to assess camera-motion alignment and guide iterative refinement of generated videos.",
       "image": "assets/research-camrm.png",
       "image_alt": "CamRM method overview: a motion-grounded rating model, a tool-calling variant, and a rating-guided video refinement loop.",

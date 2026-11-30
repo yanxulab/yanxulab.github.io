@@ -20,7 +20,7 @@ project:
 website:
   title: "Yan Xu"
   site-url: "https://yanxu.io"
-  description: "Yan Xu — multimodal AI at Google, Gemini post-training, video understanding, and generative-model evaluation."
+  description: "Yan Xu — multimodal AI at Google, with work on Gemini video post-training, visual reward models, and evaluation."
   favicon: assets/favicon.svg
   open-graph: true
   twitter-card: true
@@ -31,7 +31,7 @@ website:
     background: "#ffffff"
     foreground: "#20211e"
     right:
-      - href: index.qmd#project-demo
+      - href: index.qmd#recent-work
         text: Work
       - href: essays.qmd
         text: Blog

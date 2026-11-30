@@ -80,6 +80,13 @@ a.social-icon:hover { color: var(--link-hover); }
 .section-heading h2 { font-family: var(--sans); font-weight: 650; font-size: 29px; letter-spacing: -.7px; line-height: 1.3; margin: 0; }
 .section-aside { color: var(--ink); font-size: 14px; line-height: 1.6; }
 .section-status { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 0; padding-bottom: 24px; }
+/* Model contributions precede the career timeline without cards or row rules. */
+.recent-work { margin-bottom: 2rem; }
+.recent-work-list { display: grid; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.recent-work-entry { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 28px; align-items: start; }
+.recent-work-model h3 { font-family: var(--sans); font-size: 1.125rem; font-weight: 650; line-height: 1.5; margin: 0; }
+.recent-work-years { color: var(--muted); font-size: .875rem; line-height: 1.6; margin: .2rem 0 0; }
+.recent-work-contribution { color: var(--ink); font-size: 1rem; line-height: 1.6; margin: 0; }
 .timeline { list-style: none; margin: 0; padding: 0; }
 .timeline-entry { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 22px; padding: 0 0 28px; }
 .timeline-entry:last-child { padding-bottom: 20px; }
@@ -262,6 +269,8 @@ pre, code { font-family: var(--mono); }
 .cv-summary, .cv-experience, .cv-work { border-top: 1px solid var(--rule); padding-top: 25px; margin-top: 35px; }
 .cv-page h2 { font-family: var(--serif); font-size: 27px; font-weight: 700; letter-spacing: -.5px; margin: 0 0 23px; }
 .cv-summary > p { font-size: 18px; color: var(--ink); }
+.cv-page .recent-work { margin-top: 35px; margin-bottom: 0; }
+.cv-page .recent-work .section-heading h2 { margin-bottom: 0; }
 .cv-page .work-row { grid-template-columns: 235px minmax(0, 1fr); gap: 28px; }
 .cv-page .work-copy h3 { font-size: 20px; }
 .cv-page .work-summary { font-size: 16px; }
@@ -285,6 +294,10 @@ pre, code { font-family: var(--mono); }
   .temperature-demo { padding: 21px; }
 }
 @media (max-width: 640px) {
+  .recent-work-entry { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .recent-work-list { gap: 1.5rem; }
+  .recent-work-model { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .recent-work-years { margin: 0; white-space: nowrap; }
   .project-demo-grid { grid-template-columns: minmax(0, 1fr); }
   .navbar > .container-fluid { width: calc(100% - 40px); min-height: 65px; }
   .navbar-brand { font-size: 18px; margin-right: 15px; }

@@ -2,7 +2,7 @@
 
 Yan Xu’s personal website: selected research, visual experiments, and technical writing. Built with Quarto and published to GitHub Pages at <https://yanxu.io>.
 
-The homepage follows Bio, Experience, Demo, Selected Work, and Tech Blog. Large project videos show results before the publication list. Blog content is currently marked Under Development.
+The homepage follows Bio, Recent Work, Experience, Demo, Selected Publications, and Tech Blog. Recent Work highlights individual contributions to model development; large project videos show results before the publication list. Blog content is currently marked Under Development.
 
 ## Preview and publish
 
@@ -41,7 +41,8 @@ Edit **`profile.json`**, then preview or render. `_includes/home.html`, `blog.ht
 - `github`: the profile or repository URL used by the GitHub icon.
 - `cv_pdf`: a local PDF path or public URL used by the Experience CV link and the CV page’s View CV button. Keep the CV navbar URL in `_quarto.yml` in sync.
 - `blog_published`: keep `false` to show only Under Development on the homepage and Blog page. Set `true` when ready to restore the writing index and interactive experiment.
-- `project_demos`: large video/GIF previews between Experience and Selected Work. Each entry has a `title`, short `summary`, `links`, and either `video`/`poster` or `image`/`image_alt`. `media_note` is optional. For a video gallery, use a `title`, optional `summary`, and a `videos` array of entries with `title`, `video`, and `poster`. Each video can include a `prompt`, shown in smaller gray text below its product name. Galleries have two columns on desktop and stack on mobile. Keep web videos and posters in `assets/` with names ending in `-preview.mp4` and `-poster.jpg` so the build copies them. Videos start muted when visible; native controls allow playback and sound.
+- `recent_work`: contributions to recent models, displayed after the bio on the homepage and CV. Each entry has a model `title`, optional `years` and official product `url`, and a short `contribution` describing your specific role. Product links provide context; they do not establish personal attribution. Keep internal metrics and unannounced model versions out of public copy.
+- `project_demos`: large video/GIF previews between Experience and Selected Publications. Each entry has a `title`, short `summary`, `links`, and either `video`/`poster` or `image`/`image_alt`. `media_note` is optional. For a video gallery, use a `title`, optional `summary`, and a `videos` array of entries with `title`, `video`, and `poster`. Each video can include a `prompt`, shown in smaller gray text below its product name. Galleries have two columns on desktop and stack on mobile. Keep web videos and posters in `assets/` with names ending in `-preview.mp4` and `-poster.jpg` so the build copies them. Videos start muted when visible; native controls allow playback and sound.
 - `career`: timeline entries, latest first. Both the homepage and CV show `years`, organizations, roles or work areas, and work summaries. Use an open end date such as `2025–` for a current role. Write two plain-text sentences: `description` explains the work and methods; `impact` explains the qualitative result on a separate line. Optional `description_links` and `impact_links` map phrases to URLs, linking the first occurrence in their respective sentence. Do not publish internal metrics.
 
 Example career entry:
@@ -64,7 +65,7 @@ Use only dates and roles you have confirmed. `url` and `logo` are optional.
 
 For a before-and-after gallery, combine each pair into one synchronized video with Before on top and After below, then set `"comparison": true` on that gallery video entry. The page labels both halves and preserves the combined 10:9 frame. The CamRM clips use the same crop for both halves: 24 pixels from the top and 48 from the bottom of each original 640 × 360 frame. This reduces height by 20% without stretching the images. The two examples sit side by side on desktop and stack on mobile. Earlier horizontal and full-height stacked assets are retained separately.
 
-The homepage follows **Bio → Experience → Demo → Selected Work → Tech Blog**. **Selected Work** lists papers newest first, and **All Publications ↗** opens the Google Scholar profile configured in `scholar`. Each publication shows its linked title, full author list, venue/year/status, action links, then a short one- or two-sentence summary in the same gray as the authors. Unconfirmed author lists are omitted; entries without a `Paper` URL keep plain-text titles. Add entries to `work` in that order:
+The homepage follows **Bio → Recent Work → Experience → Demo → Selected Publications → Tech Blog**. **Selected Publications** lists papers newest first, and **All Publications ↗** opens the Google Scholar profile configured in `scholar`. The Work navbar points to `#recent-work`; the existing `#project-demo` and `#selected-work` anchors remain available. Each publication shows its linked title, full author list, venue/year/status, action links, then a short one- or two-sentence summary in the same gray as the authors. Unconfirmed author lists are omitted; entries without a `Paper` URL keep plain-text titles. Add entries to `work` in that order:
 
 ```json
 {

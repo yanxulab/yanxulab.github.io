@@ -1,6 +1,6 @@
 ---
-title: "Selected Work"
-description: "Selected papers and projects by Yan Xu."
+title: "Selected Publications"
+description: "Selected publications by Yan Xu."
 ---
 
 {{< include _includes/work.html >}}
