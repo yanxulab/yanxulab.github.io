@@ -21,19 +21,19 @@
       "title": "Gemini",
       "years": "2025–2026",
       "url": "https://deepmind.google/models/gemini/",
-      "contribution": "Developed SFT and RL post-training recipes for video understanding, including long-form temporal localization. Built high-FPS and multi-task evaluations used to assess model capabilities and release readiness."
+      "contribution": "Developed video post-training and evaluation methods to improve video understanding and support model releases."
     },
     {
       "title": "Nano Banana",
       "years": "2026",
       "url": "https://deepmind.google/models/gemini-image/",
-      "contribution": "Contributed to visual reward models for image-generation RL, with work on training-data curation, checkpoint merging, and model selection."
+      "contribution": "Contributed to visual reward models for image-generation RL, improving image quality and alignment with human preferences."
     },
     {
       "title": "Gemini Omni",
       "years": "2026",
       "url": "https://deepmind.google/models/gemini-omni/",
-      "contribution": "Led CamRM, a camera-motion critic grounded in optical flow and global motion. The work was incorporated into Gemini Omni reward-model training."
+      "contribution": "Led CamRM, a camera-motion critic adopted into Gemini Omni reward-model training."
     }
   ],
   "project_demos": [

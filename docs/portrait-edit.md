@@ -10,6 +10,7 @@
 - Website version: `assets/portrait-scholar.jpg`.
 - Source: [the public Google Scholar profile photo](https://scholar.googleusercontent.com/citations?view_op=view_photo&user=U_R0PWEAAAAJ&citpid=1), retrieved November 29, 2026.
 - Original dimensions: 128 × 128 pixels, JPEG. Stored without editing or re-encoding; the circular mask is CSS only.
+- A thin neutral border and pale-gray CSS frame separate the white portrait background from the white page.
 - The original outdoor photo and its earlier crop remain available in `assets/`.
 
 ## Archived outdoor crop: Imagegen prompt

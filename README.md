@@ -4,7 +4,7 @@ Yan Xu’s personal website: selected research, visual experiments, and technica
 
 The homepage follows Bio, Recent Work, Experience, Demo, Selected Publications, and Tech Blog. Recent Work highlights individual contributions to model development; large project videos show results before the publication list. Blog content is currently marked Under Development.
 
-The homepage, navigation, and footer share a 1240px maximum width. Desktop bio text is 23px, Recent Work is about 21px, Experience is 20px, and publication metadata is 18px. Inner text columns expand with the page; mobile layouts retain readable type and stack media and text. Blog and CV reading pages keep their narrower 720px measure.
+The homepage, navigation, and footer share a 1240px maximum width. Desktop bio text is 25px, Recent Work is about 23px, Experience is 22px, and publication metadata is 20px. Recent Work uses one concise contribution-and-purpose sentence per model. Inner text columns expand with the page; mobile layouts retain readable type and stack media and text. Blog and CV reading pages keep their narrower 720px measure.
 
 ## Preview and publish
 
