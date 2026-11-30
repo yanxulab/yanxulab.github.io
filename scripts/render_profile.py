@@ -217,10 +217,10 @@ def home(profile):
     blog_section = f'<section class="tech-blog-section" id="tech-blog" aria-labelledby="blog-title"><div class="section-heading"><h2 id="blog-title">Tech Blog</h2>{blog_link}</div>{experiment(home=True)}</section>' if profile.get("blog_published") else ""
     return f"""
 <div class="home-shell">
-<section class="intro" aria-labelledby="intro-name"><h1 id="intro-name">{esc(profile['name'])}</h1><div class="bio">{bio(profile)}</div><div class="intro-profile">{portrait}{socials(profile)}</div></section>
+<section class="intro" aria-labelledby="intro-name"><h1 id="intro-name">About</h1><div class="bio">{bio(profile)}</div><div class="intro-profile">{portrait}{socials(profile)}</div></section>
 <section class="career-section" id="experience" aria-labelledby="career-title"><div class="section-heading"><h2 id="career-title">{timeline_title}</h2><span class="section-aside">{link('CV ↗', profile.get('cv_pdf') or 'cv.qmd')}</span></div>{career(profile)}</section>
 {project_demos(profile)}
-<section class="selected-work" id="selected-work" aria-labelledby="work-title"><div class="section-heading"><h2 id="work-title">Works</h2>{scholar_link}</div>{works(profile)}</section>
+<section class="selected-work" id="selected-work" aria-labelledby="work-title"><div class="section-heading"><h2 id="work-title">Selected Works</h2>{scholar_link}</div>{works(profile)}</section>
 {blog_section}
 </div>
 """
