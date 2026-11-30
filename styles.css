@@ -97,21 +97,21 @@ a.social-icon:hover { color: var(--link-hover); }
 .section-aside { color: var(--ink); font-size: 20px; line-height: 1.6; }
 .section-status { color: var(--muted); font-size: 17px; line-height: 1.6; margin: 0; padding-bottom: 24px; }
 .timeline { list-style: none; margin: 0; padding: 0; }
-.timeline-entry { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 22px; padding: 0 0 28px; }
-.timeline-entry:last-child { padding-bottom: 20px; }
+.timeline-entry { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 22px; padding: 0 0 22px; }
+.timeline-entry:last-child { padding-bottom: 14px; }
 .timeline-date { color: var(--ink); font-size: 17px; font-family: var(--sans); font-variant-numeric: tabular-nums; padding-top: 4px; }
 .timeline-detail { border-left: 1px solid var(--rule); padding: 0 0 4px 25px; position: relative; }
 .timeline-detail::before { content: ""; width: 7px; height: 7px; background: var(--ink); border: 3px solid var(--paper); box-sizing: content-box; border-radius: 50%; position: absolute; top: 7px; left: -7px; }
 .timeline-detail h3 { font-family: var(--sans); font-size: 28px; font-weight: 600; margin: 0 0 6px; line-height: 1.4; }
 .timeline-detail h3 a { font-weight: inherit; }
 .timeline-detail p { color: var(--ink); font-size: 24px; line-height: 1.5; margin: 0; max-width: 980px; }
-.timeline-detail .timeline-role { color: var(--muted); font-size: 22px; margin-bottom: 5px; }
+.timeline-detail .timeline-role { color: var(--muted); font-size: 20px; margin-bottom: 5px; }
 .timeline-detail .timeline-impact { margin-top: 6px; }
-.timeline-sections { display: grid; gap: 24px; margin-top: 18px; scroll-margin-top: 100px; }
-.timeline-work-section h4 { font-family: var(--sans); font-size: 26px; font-weight: 600; line-height: 1.35; margin: 0 0 10px; max-width: 980px; }
-.timeline-bullets { list-style: disc; font-size: 24px; line-height: 1.5; margin: 0; padding-left: 1.15em; max-width: 980px; }
+.timeline-sections { display: grid; gap: 16px; margin-top: 12px; scroll-margin-top: 100px; }
+.timeline-work-section h4 { font-family: var(--sans); font-size: 24px; font-weight: 600; line-height: 1.35; margin: 0 0 6px; max-width: 980px; }
+.timeline-bullets { list-style: disc; font-size: 20px; line-height: 1.45; margin: 0; padding-left: 1.15em; max-width: 980px; }
 .timeline-bullets li { padding-left: 3px; }
-.timeline-bullets li + li { margin-top: 8px; }
+.timeline-bullets li + li { margin-top: 4px; }
 .timeline-bullets li::marker { color: var(--ink); }
 .career-logo { float: right; object-fit: contain; margin: 3px 0 10px 15px; }
 /* Experience timeline colors. */
@@ -336,9 +336,9 @@ pre, code { font-family: var(--mono); }
   .timeline-detail h3 { font-size: 24px; }
   .timeline-detail p { font-size: 21px; }
   .timeline-detail .timeline-role { font-size: 20px; }
-  .timeline-work-section h4 { font-size: 22px; }
-  .timeline-bullets { font-size: 21px; }
-  .timeline-sections { gap: 20px; margin-top: 16px; }
+  .timeline-work-section h4 { font-size: 21px; }
+  .timeline-bullets { font-size: 18px; }
+  .timeline-sections { gap: 14px; margin-top: 10px; }
   .career-section { margin-bottom: 25px; }
   .work-row, .cv-page .work-row, .workbench .work-row { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .work-copy h3, .cv-page .work-copy h3 { font-size: 25px; }

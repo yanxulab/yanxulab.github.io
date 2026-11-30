@@ -74,15 +74,15 @@
         {
           "title": "Gemini Visual Critic for Image/Video Generation Improvement",
           "bullets": [
-            "Visual reward modeling for image and video generation, improving generation quality and alignment with human preferences.",
+            "Visual reward modeling to improve image/video quality and alignment with human preferences.",
             "Multimodal feedback for RL post-training of Nano Banana and Gemini Omni."
           ]
         },
         {
           "title": "Agentic Video Generation",
           "bullets": [
-            "Agentic workflows for end-to-end video creation through coordinated image, video, and audio generation.",
-            "Multimodal self-critique and iterative refinement to improve content quality and reduce manual intervention."
+            "Agentic video creation through coordinated image, video, and audio generation.",
+            "Iterative multimodal self-critique to improve content quality and reduce manual review."
           ]
         }
       ],
@@ -118,7 +118,7 @@
         {
           "title": "3D Human and Camera Pose Estimation",
           "bullets": [
-            "Combined person re-identification and multi-view geometry for joint human-pose estimation and camera calibration in uncalibrated camera networks (Thesis)."
+            "Joint pose estimation in uncalibrated camera networks using re-ID and multi-view geometry (Thesis)."
           ],
           "text_links": {
             "Thesis": "https://www.proquest.com/openview/d88a6415df2d38682018c44d88d0b151/1?pq-origsite=gscholar&cbl=18750&diss=y"
@@ -127,7 +127,7 @@
         {
           "title": "Multi-Camera Person Association",
           "bullets": [
-            "Developed visio-temporal attention for cross-camera person association, improving identity matching and generalization to non-overlapping views."
+            "Developed visio-temporal attention for person matching across non-overlapping camera views."
           ]
         }
       ],
