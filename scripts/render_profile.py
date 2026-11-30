@@ -215,16 +215,7 @@ def home(profile):
     scholar_link = f'<span class="section-aside">{link("Google Scholar ↗", profile["scholar"])}</span>' if profile.get("scholar") else ""
     blog_link = f'<span class="section-aside">{link("Visit the Blog ↗", "essays.qmd")}</span>' if profile.get("blog_published") else ""
     blog_section = f'<section class="tech-blog-section" id="tech-blog" aria-labelledby="blog-title"><div class="section-heading"><h2 id="blog-title">Tech Blog</h2>{blog_link}</div>{experiment(home=True)}</section>' if profile.get("blog_published") else ""
-    sections = [("about", "About"), ("experience", timeline_title)]
-    if profile.get("project_demos"):
-        sections.append(("project-demo", "Demo"))
-    sections.append(("selected-work", "Selected Works"))
-    if profile.get("blog_published"):
-        sections.append(("tech-blog", "Tech Blog"))
-    section_links = "".join(f'<li><a href="#{target}">{esc(title)}</a></li>' for target, title in sections)
-    section_nav = f'<nav class="section-nav" aria-label="On This Page"><ul>{section_links}</ul></nav>'
     return f"""
-{section_nav}
 <div class="home-shell">
 <section class="intro" id="about" aria-labelledby="intro-name"><h1 id="intro-name">About</h1><div class="bio">{bio(profile)}</div><div class="intro-profile">{portrait}{socials(profile)}</div></section>
 <section class="career-section" id="experience" aria-labelledby="career-title"><div class="section-heading"><h2 id="career-title">{timeline_title}</h2><span class="section-aside">{link('CV ↗', profile.get('cv_pdf') or 'cv.qmd')}</span></div>{career(profile)}</section>
