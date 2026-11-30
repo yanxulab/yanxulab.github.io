@@ -386,6 +386,63 @@ pre, code { font-family: var(--mono); }
   .navbar-nav { gap: 10px; }
   .navbar-nav .nav-link { font-size: 14px; }
 }
+/* Desktop proportions match the previous layout viewed at 90% browser zoom. */
+@media (min-width: 641px) {
+  :root { --page-width: 864px; --reading-width: 486px; }
+  body { font-size: 16.2px; }
+  .navbar > .container-fluid { width: min(var(--page-width), calc(100% - 43.2px)); min-height: 45px; }
+  .navbar-brand { font-size: 25.2px; }
+  .navbar-nav { gap: 18px; }
+  .navbar-nav .nav-link { font-size: 14.4px; padding: 13.5px 0 !important; }
+  body.home-page main.content, body.blog-page main.content, body.cv-page main.content { width: min(var(--page-width), calc(100% - 43.2px)); margin-bottom: 43.2px; }
+  body.blog-page main.content, body.cv-page main.content { width: min(var(--reading-width), calc(100% - 43.2px)); }
+  .intro { grid-template-columns: minmax(0, 1fr) 216px; gap: 14.4px 32.4px; padding: 32.4px 0 28.8px; }
+  .intro h1 { font-size: 27px; }
+  .intro-profile { width: 216px; }
+  .portrait { width: 216px; height: 216px; }
+  .intro-profile .social-links { gap: 9px; margin-top: 13.5px; }
+  .intro-profile .social-icon { width: 36px; height: 36px; flex: 0 0 36px; }
+  .intro-profile .social-icon svg { width: 21.6px; height: 21.6px; }
+  .intro .bio { font-size: 18px; }
+  .bio p { margin-bottom: 8.1px; }
+  .section-heading { gap: 13.5px; padding-top: 14.4px; margin-bottom: 13.5px; }
+  .section-heading h2 { font-size: 27px; }
+  .section-aside { font-size: 13.5px; }
+  .timeline-entry { grid-template-columns: 73.8px minmax(0, 1fr); gap: 14.4px; padding-bottom: 14.4px; }
+  .timeline-entry:last-child { padding-bottom: 9px; }
+  .timeline-date { font-size: 12.6px; white-space: nowrap; }
+  .timeline-detail { padding-left: 17.1px; }
+  .timeline-detail h3 { font-size: 18.9px; }
+  .timeline-detail p { font-size: 16.2px; }
+  .timeline-detail .timeline-role { font-size: 14.4px; margin-bottom: 3.6px; }
+  .timeline-sections { gap: 10.8px; margin-top: 8.1px; }
+  .timeline-work-section h4 { font-size: 16.2px; margin-bottom: 3.6px; }
+  .timeline-bullets { font-size: 14.4px; }
+  .timeline-bullets li + li { margin-top: 2.7px; }
+  .work-row { grid-template-columns: 270px minmax(0, 1fr); gap: 24.3px; margin-bottom: 25.2px; }
+  .work-copy h3 { font-size: 19.8px; }
+  .work-copy > p { font-size: 16.2px; }
+  .work-copy .work-meta { font-size: 15.3px; margin-bottom: 8.1px; }
+  .work-links a { font-size: 14.4px; }
+  .publication-row { margin-bottom: 34.2px; }
+  .project-demos { margin-bottom: 25.2px; }
+  .project-demo + .project-demo { margin-top: 27px; }
+  .project-demo-heading h3 { font-size: 18.9px; }
+  .project-demo-description { font-size: 16.2px; }
+  .project-demo-grid { gap: 16.2px; }
+  .footer .nav-footer { width: min(var(--page-width), calc(100% - 43.2px)); min-height: 50.4px; padding: 13.5px 0; }
+  .cv-page .work-row { grid-template-columns: 158.4px minmax(0, 1fr); gap: 18.9px; }
+}
+@media (min-width: 641px) and (max-width: 800px) {
+  .intro { grid-template-columns: minmax(0, 1fr) 180px; column-gap: 21.6px; }
+  .intro .bio { font-size: 17.1px; }
+  .intro-profile { width: 180px; }
+  .portrait { width: 180px; height: 180px; }
+  .intro-profile .social-links { gap: 3.6px; }
+  .intro-profile .social-icon { width: 32.4px; height: 32.4px; flex-basis: 32.4px; }
+  .intro-profile .social-icon svg { width: 18px; height: 18px; }
+  .work-row { grid-template-columns: 189px minmax(0, 1fr); gap: 18px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto !important; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
