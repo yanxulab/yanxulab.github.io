@@ -93,9 +93,16 @@ def career(profile):
         if entry.get("url"):
             organization = link(entry["organization"], entry["url"])
         logo = f'<img class="career-logo" src="{url(entry["logo"])}" alt="" width="36" height="36" loading="lazy">' if entry.get("logo") else ""
-        description = linked_text(entry.get("description", ""), entry.get("description_links", {}))
+        description = '<p>' + linked_text(entry["description"], entry.get("description_links", {})) + '</p>' if entry.get("description") else ""
+        highlights = []
+        for item in entry.get("highlights", []):
+            title = link(item["title"], item["url"], "timeline-model-link") if item.get("url") else esc(item["title"])
+            contribution = linked_text(item["contribution"], item.get("contribution_links", {}))
+            highlights.append(f'<li><p>{title}: {contribution}</p></li>')
+        highlights_id = f' id="{esc(entry["highlights_id"])}"' if entry.get("highlights_id") else ""
+        highlights = f'<ul class="timeline-highlights"{highlights_id} role="list" aria-label="Work highlights">' + "".join(highlights) + '</ul>' if highlights else ""
         impact = '<p class="timeline-impact">' + linked_text(entry["impact"], entry.get("impact_links", {})) + '</p>' if entry.get("impact") else ""
-        rows.append(f'<li class="timeline-entry"><div class="timeline-date">{esc(entry["years"])}</div><div class="timeline-detail">{logo}<h3>{organization}</h3><p class="timeline-role">{esc(entry["title"])}</p><p>{description}</p>{impact}</div></li>')
+        rows.append(f'<li class="timeline-entry"><div class="timeline-date">{esc(entry["years"])}</div><div class="timeline-detail">{logo}<h3>{organization}</h3><p class="timeline-role">{esc(entry["title"])}</p>{description}{highlights}{impact}</div></li>')
     return '<ol class="timeline">' + "".join(rows) + "</ol>"
 
 
@@ -201,17 +208,6 @@ def project_demos(profile):
     return '<section class="project-demos" id="project-demo" aria-labelledby="demo-title"><div class="section-heading"><h2 id="demo-title">Demo</h2></div>' + "".join(entries) + '</section>'
 
 
-def recent_work(profile):
-    entries = []
-    for item in profile.get("recent_work", []):
-        heading = link(item["title"], item["url"]) if item.get("url") else esc(item["title"])
-        years = f'<p class="recent-work-years">{esc(item["years"])}</p>' if item.get("years") else ""
-        entries.append(f'<li class="recent-work-entry"><div class="recent-work-model"><h3>{heading}</h3>{years}</div><p class="recent-work-contribution">{esc(item["contribution"])}</p></li>')
-    if not entries:
-        return ""
-    return '<section class="recent-work" id="recent-work" aria-labelledby="recent-work-title"><div class="section-heading"><h2 id="recent-work-title">Recent Work</h2></div><ul class="recent-work-list">' + "".join(entries) + '</ul></section>'
-
-
 def home(profile):
     portrait = f'<img class="portrait" src="{url(profile["portrait"])}" alt="{esc(profile["portrait_alt"])}" width="220" height="220">' if profile.get("portrait") else '<div class="hero-note" aria-hidden="true"><span class="note-index">A working notebook</span><div class="tensor-motif"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Build.<br>Measure.<br>Understand.</span></div>'
     timeline_title = "Experience" if profile.get("career") else "Current Focus"
@@ -221,8 +217,7 @@ def home(profile):
     return f"""
 <div class="home-shell">
 <section class="intro" aria-labelledby="intro-name"><h1 id="intro-name">{esc(profile['name'])}</h1><div class="bio">{bio(profile)}</div><div class="intro-profile">{portrait}{socials(profile)}</div></section>
-{recent_work(profile)}
-<section class="career-section" aria-labelledby="career-title"><div class="section-heading"><h2 id="career-title">{timeline_title}</h2><span class="section-aside">{link('CV ↗', profile.get('cv_pdf') or 'cv.qmd')}</span></div>{career(profile)}</section>
+<section class="career-section" id="experience" aria-labelledby="career-title"><div class="section-heading"><h2 id="career-title">{timeline_title}</h2><span class="section-aside">{link('CV ↗', profile.get('cv_pdf') or 'cv.qmd')}</span></div>{career(profile)}</section>
 {project_demos(profile)}
 <section class="selected-work" id="selected-work" aria-labelledby="work-title"><div class="section-heading"><h2 id="work-title">Selected Publications</h2>{scholar_link}</div>{works(profile)}</section>
 <section class="tech-blog-section" id="tech-blog" aria-labelledby="blog-title"><div class="section-heading"><h2 id="blog-title">Tech Blog</h2>{blog_link}</div>{blog_preview}</section>
@@ -255,7 +250,7 @@ def blog(profile):
 def cv(profile):
     pdf = f'<p>{link("View CV ↗", profile["cv_pdf"], "text-cta")}</p>' if profile.get("cv_pdf") else '<p class="cv-status">A full CV will be added here.</p>'
     title = "Experience & Education" if profile.get("career") else "Current Focus"
-    return f'<div class="reading-shell"><header class="reading-header"><p class="eyebrow">Curriculum Vitae</p><h1>{esc(profile["name"])}</h1>{pdf}</header><section class="cv-summary"><h2>Profile</h2>{bio(profile)}{socials(profile)}</section>{recent_work(profile)}<section class="cv-experience"><h2>{title}</h2>{career(profile)}</section><section class="cv-work"><h2>Selected Publications</h2>{works(profile)}</section></div>'
+    return f'<div class="reading-shell"><header class="reading-header"><p class="eyebrow">Curriculum Vitae</p><h1>{esc(profile["name"])}</h1>{pdf}</header><section class="cv-summary"><h2>Profile</h2>{bio(profile)}{socials(profile)}</section><section class="cv-experience" id="experience"><h2>{title}</h2>{career(profile)}</section><section class="cv-work"><h2>Selected Publications</h2>{works(profile)}</section></div>'
 
 
 def main():

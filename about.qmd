@@ -5,4 +5,4 @@ description: "About Yan Xu."
 
 {{< include _includes/bio.html >}}
 
-[Recent Work](index.qmd#recent-work) · [Selected Publications](index.qmd#selected-work) · [Blog](essays.qmd) · [CV](https://drive.google.com/file/d/1QIUxPINKNxTQX0JVOabTScNfoQfPyNxq/view?usp=sharing)
+[Experience](index.qmd#experience) · [Selected Publications](index.qmd#selected-work) · [Blog](essays.qmd) · [CV](https://drive.google.com/file/d/1QIUxPINKNxTQX0JVOabTScNfoQfPyNxq/view?usp=sharing)

@@ -31,7 +31,7 @@ website:
     background: "#ffffff"
     foreground: "#20211e"
     right:
-      - href: index.qmd#recent-work
+      - href: index.qmd#experience
         text: Work
       - href: essays.qmd
         text: Blog

@@ -1,13 +1,13 @@
 {
   "name": "Yan Xu",
   "bio": [
-    "Yan Xu works on multimodal AI at Google. He develops post-training methods and visual reward models for multimodal understanding and generation, with contributions to Gemini video capabilities, Nano Banana image generation, and Gemini Omni.",
-    "Previously at Waymo, he worked on perception foundation models and onboard perception systems for autonomous driving. He received his Ph.D. in Electrical and Computer Engineering from Carnegie Mellon University, advised by Kris Kitani, where he studied joint 3D human pose estimation and camera calibration."
+    "I am a software engineer at Google working on Gemini multimodal post-training and evaluation, and on Gemini as visual critic to improve image (Nano Banana) and video (Omni) generation through RL.",
+    "Previously at Waymo, I worked on perception foundation models and onboard perception for autonomous driving. I earned my Ph.D. from Carnegie Mellon University under Kris Kitani’s supervision, focusing on 3D human and camera pose estimation."
   ],
   "bio_links": {
     "Gemini": "https://deepmind.google/models/gemini/",
     "Nano Banana": "https://deepmind.google/models/gemini-image/",
-    "Gemini Omni": "https://deepmind.google/models/gemini-omni/",
+    "Omni": "https://deepmind.google/models/gemini-omni/",
     "Kris Kitani": "https://kriskitani.github.io/"
   },
   "portrait": "assets/portrait-headshot.jpg",
@@ -19,26 +19,6 @@
   "linkedin": "https://www.linkedin.com/in/yan-xu-495406a6/",
   "cv_pdf": "https://drive.google.com/file/d/1QIUxPINKNxTQX0JVOabTScNfoQfPyNxq/view?usp=sharing",
   "blog_published": false,
-  "recent_work": [
-    {
-      "title": "Gemini",
-      "years": "2025–2026",
-      "url": "https://deepmind.google/models/gemini/",
-      "contribution": "Developed video post-training and evaluation methods to improve video understanding and support model releases."
-    },
-    {
-      "title": "Nano Banana",
-      "years": "2026",
-      "url": "https://deepmind.google/models/gemini-image/",
-      "contribution": "Contributed to visual reward models for image-generation RL, improving image quality and alignment with human preferences."
-    },
-    {
-      "title": "Gemini Omni",
-      "years": "2026",
-      "url": "https://deepmind.google/models/gemini-omni/",
-      "contribution": "Led CamRM, a camera-motion critic adopted into Gemini Omni reward-model training."
-    }
-  ],
   "project_demos": [
     {
       "title": "Prompt-to-Ad Generation",
@@ -82,32 +62,48 @@
       "years": "2025–",
       "organization": "Google",
       "title": "Senior Software Engineer · Cloud AI",
-      "description": "I develop Gemini video post-training recipes and benchmarks, alongside visual critics and reward models for image and video generation.",
-      "impact": "My work supports Gemini multimodal launches and contributes to reward-model training for Nano Banana and Gemini Omni.",
-      "impact_links": {
-        "Gemini multimodal launches": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
-      },
+      "highlights_id": "recent-work",
+      "highlights": [
+        {
+          "title": "Gemini",
+          "url": "https://deepmind.google/models/gemini/",
+          "contribution": "video post-training and evaluation methods to improve video understanding and support model releases.",
+          "contribution_links": {
+            "model releases": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
+          }
+        },
+        {
+          "title": "Nano Banana",
+          "url": "https://deepmind.google/models/gemini-image/",
+          "contribution": "visual reward models for image-generation RL, improving image quality and alignment with human preferences."
+        },
+        {
+          "title": "Gemini Omni",
+          "url": "https://deepmind.google/models/gemini-omni/",
+          "contribution": "camera-motion critic adopted into Gemini Omni reward-model training."
+        }
+      ],
       "url": "https://www.google.com/"
     },
     {
       "years": "2022–2025",
       "organization": "Waymo",
       "title": "Software Engineer · Perception",
-      "description": "I worked on perception foundation models and Transformer-based onboard detectors, using auto-labeling and targeted data curation to improve training data.",
+      "description": "Worked on perception foundation models and Transformer-based onboard detectors, using auto-labeling and targeted data curation to improve training data.",
       "description_links": {
         "perception foundation models": "https://waymo.com/blog/2024/10/ai-and-ml-at-waymo/"
       },
-      "impact": "My work improved pedestrian and vehicle detection in challenging driving conditions and supported fleet-wide deployment.",
+      "impact": "Improved pedestrian and vehicle detection in challenging driving conditions and supported fleet-wide deployment.",
       "url": "https://waymo.com/"
     },
     {
       "years": "2016–2022",
       "organization": "Carnegie Mellon University",
       "title": "Ph.D. · Computer Vision & Machine Learning",
-      "description": "My Ph.D. research combined person re-identification, multi-view geometry, and optimization for joint 3D human pose estimation and camera calibration.",
-      "impact": "My thesis focused on extending multi-person 3D pose estimation to uncalibrated camera networks beyond controlled laboratory settings.",
+      "description": "Combined person re-identification, multi-view geometry, and optimization for joint 3D human pose estimation and camera calibration.",
+      "impact": "Focused on extending multi-person 3D pose estimation to uncalibrated camera networks beyond controlled laboratory settings (Thesis).",
       "impact_links": {
-        "My thesis": "https://www.proquest.com/openview/d88a6415df2d38682018c44d88d0b151/1?pq-origsite=gscholar&cbl=18750&diss=y"
+        "Thesis": "https://www.proquest.com/openview/d88a6415df2d38682018c44d88d0b151/1?pq-origsite=gscholar&cbl=18750&diss=y"
       },
       "url": "https://www.cs.cmu.edu/~yxu2/"
     }
