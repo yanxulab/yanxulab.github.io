@@ -2,9 +2,9 @@
 
 Yan Xu’s personal website: selected research, visual experiments, and technical writing. Built with Quarto and published to GitHub Pages at <https://yanxu.io>.
 
-The homepage follows Bio, Experience, Demo, Selected Publications, and Tech Blog. Model work appears as three concise highlights within the Google experience; large project videos show results before the publication list. Blog content is currently marked Under Development.
+The homepage follows Bio, Experience, Demo, and Selected Publications. Each experience groups work into named sections with short bullets: three sections at Google, two at Waymo, and two at CMU. Experience describes broad work areas and qualitative outcomes; inline links are limited to the thesis rather than repeated product links. Large project videos show results before the publication list. The empty Tech Blog section is hidden; the navbar still links to the Blog page, currently marked Under Development.
 
-The homepage, navigation, and footer share a 1240px maximum width. Desktop bio text is 25px, Experience is 22px, and publication metadata is 20px. Google model highlights use concise descriptions without a separate Recent Work section. Inner text columns expand with the page; mobile layouts retain readable type and stack media and text. Blog and CV reading pages keep their narrower 720px measure.
+The homepage, navigation, and footer share a 1240px maximum width. Desktop bio text is 27px, Experience bullets are 24px, and publication metadata is 22px. The portrait is 320px on desktop, 240px on tablets, and 160px on phones. Mobile timelines place dates above each company so larger text and bullets use the available width. Blog and CV reading pages keep their narrower 720px measure.
 
 ## Preview and publish
 
@@ -42,9 +42,9 @@ Edit **`profile.json`**, then preview or render. `_includes/home.html`, `blog.ht
 - `email`, `scholar`, `x`, `linkedin`: add the full profile URL, or just the address for `email`. Empty entries appear as non-clickable icons with a descriptive tooltip. Icons are ordered LinkedIn, Email, Google Scholar, GitHub, X.
 - `github`: the profile or repository URL used by the GitHub icon.
 - `cv_pdf`: a local PDF path or public URL used by the Experience CV link and the CV page’s View CV button. Keep the CV navbar URL in `_quarto.yml` in sync.
-- `blog_published`: keep `false` to show only Under Development on the homepage and Blog page. Set `true` when ready to restore the writing index and interactive experiment.
+- `blog_published`: keep `false` to hide Tech Blog on the homepage and show Under Development on the Blog page. Set `true` when ready to restore the homepage Tech Blog section, writing index, and interactive experiment.
 - `project_demos`: large video/GIF previews between Experience and Selected Publications. Each entry has a `title`, short `summary`, `links`, and either `video`/`poster` or `image`/`image_alt`. `media_note` is optional. For a video gallery, use a `title`, optional `summary`, and a `videos` array of entries with `title`, `video`, and `poster`. Each video can include a `prompt`, shown in smaller gray text below its product name. Galleries have two columns on desktop and stack on mobile. Keep web videos and posters in `assets/` with names ending in `-preview.mp4` and `-poster.jpg` so the build copies them. Videos start muted when visible; native controls allow playback and sound.
-- `career`: timeline entries, latest first. Both the homepage and CV show `years`, organizations, roles or work areas, and work summaries. Use an open end date such as `2025–` for a current role. Optional `description` and `impact` use verb-led plain text for work, methods, and qualitative results. Optional `description_links` and `impact_links` map phrases to URLs. Model work can instead appear in `highlights`, each with a `title`, official product `url`, short `contribution`, and optional `contribution_links` phrase-to-URL mapping. `highlights_id` preserves a stable bookmark. Product links provide context rather than establish personal attribution. Do not publish internal metrics or unannounced model versions.
+- `career`: timeline entries, latest first. Both the homepage and CV show `years`, organizations, roles or work areas, and work summaries. Use an open end date such as `2025–` for a current role. Group work in `sections`, each with a `title`, plain-text `bullets`, and optional `text_links` phrase-to-URL mapping. `sections_id` preserves a stable bookmark for the group. Optional legacy `description`/`impact` paragraphs and their phrase-to-URL maps remain supported. Product links provide context rather than establish personal attribution. Do not publish internal metrics or unannounced model versions.
 
 Example career entry:
 
@@ -66,7 +66,7 @@ Use only dates and roles you have confirmed. `url` and `logo` are optional.
 
 For a before-and-after gallery, combine each pair into one synchronized video with Before on top and After below, then set `"comparison": true` on that gallery video entry. The page labels both halves and preserves the combined 10:9 frame. The CamRM clips use the same crop for both halves: 24 pixels from the top and 48 from the bottom of each original 640 × 360 frame. This reduces height by 20% without stretching the images. The two examples sit side by side on desktop and stack on mobile. Earlier horizontal and full-height stacked assets are retained separately.
 
-The homepage follows **Bio → Experience → Demo → Selected Publications → Tech Blog**. **Selected Publications** lists papers newest first, and **All Publications ↗** opens the Google Scholar profile configured in `scholar`. The Work navbar points to `#experience`; the legacy `#recent-work` bookmark now targets Google's model highlights. The `#project-demo` and `#selected-work` anchors remain available. Each publication shows its linked title, full author list, venue/year/status, action links, then a short one- or two-sentence summary in the same gray as the authors. Unconfirmed author lists are omitted; entries without a `Paper` URL keep plain-text titles. Add entries to `work` in that order:
+The homepage follows **Bio → Experience → Demo → Selected Publications**, with **Tech Blog** restored when `blog_published` is enabled. **Selected Publications** lists papers newest first, and **All Publications ↗** opens the Google Scholar profile configured in `scholar`. The Work navbar points to `#experience`; the legacy `#recent-work` bookmark now targets Google's work sections. The `#project-demo` and `#selected-work` anchors remain available. Each publication shows its linked title, full author list, venue/year/status, action links, then a short one- or two-sentence summary in the same gray as the authors. Unconfirmed author lists are omitted; entries without a `Paper` URL keep plain-text titles. Add entries to `work` in that order:
 
 ```json
 {
@@ -127,7 +127,7 @@ Existing article URLs are preserved. Their source outlines remain directly acces
 - `styles.css`: shared design, responsive layouts, and article typography.
 - `assets/site.js`: the interactive temperature demonstration.
 - `assets/figure-viewer.js`: accessible figure previews with zoom and keyboard controls.
-- `assets/favicon.svg`: the dark-navy tab icon with a white Y; the previous YX variant is retained in `assets/favicon-yx.svg`.
+- `assets/favicon-globe.svg`: the gray globe tab icon. The previous dark-navy Y and YX icons are retained in `assets/favicon.svg` and `assets/favicon-yx.svg`.
 - `scripts/render_profile.py`: generates static HTML from the profile data.
 - `assets/portrait-original.jpg`: the original photo migrated from the supplied [CMU website](https://www.cs.cmu.edu/~yxu2/), preserved unchanged.
 - `assets/portrait-headshot.jpg`: the current outdoor head-and-shoulders portrait; [portrait sources and editing details](docs/portrait-edit.md).

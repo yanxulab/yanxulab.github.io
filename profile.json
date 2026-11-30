@@ -62,25 +62,28 @@
       "years": "2025–",
       "organization": "Google",
       "title": "Senior Software Engineer · Cloud AI",
-      "highlights_id": "recent-work",
-      "highlights": [
+      "sections_id": "recent-work",
+      "sections": [
         {
-          "title": "Gemini",
-          "url": "https://deepmind.google/models/gemini/",
-          "contribution": "video post-training and evaluation methods to improve video understanding and support model releases.",
-          "contribution_links": {
-            "model releases": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/"
-          }
+          "title": "Gemini Multimodal",
+          "bullets": [
+            "Multimodal post-training (SFT and RL) for Gemini video understanding and long-context capabilities.",
+            "Capability evaluation for enterprise applications, supporting Gemini launches on Google Cloud."
+          ]
         },
         {
-          "title": "Nano Banana",
-          "url": "https://deepmind.google/models/gemini-image/",
-          "contribution": "visual reward models for image-generation RL, improving image quality and alignment with human preferences."
+          "title": "Gemini Visual Critic for Image/Video Generation Improvement",
+          "bullets": [
+            "Visual reward modeling for image and video generation, improving generation quality and alignment with human preferences.",
+            "Multimodal feedback for RL post-training of Nano Banana and Gemini Omni."
+          ]
         },
         {
-          "title": "Gemini Omni",
-          "url": "https://deepmind.google/models/gemini-omni/",
-          "contribution": "camera-motion critic adopted into Gemini Omni reward-model training."
+          "title": "Agentic Video Generation",
+          "bullets": [
+            "Agentic workflows for end-to-end video creation through coordinated image, video, and audio generation.",
+            "Multimodal self-critique and iterative refinement to improve content quality and reduce manual intervention."
+          ]
         }
       ],
       "url": "https://www.google.com/"
@@ -89,22 +92,45 @@
       "years": "2022–2025",
       "organization": "Waymo",
       "title": "Software Engineer · Perception",
-      "description": "Worked on perception foundation models and Transformer-based onboard detectors, using auto-labeling and targeted data curation to improve training data.",
-      "description_links": {
-        "perception foundation models": "https://waymo.com/blog/2024/10/ai-and-ml-at-waymo/"
-      },
-      "impact": "Improved pedestrian and vehicle detection in challenging driving conditions and supported fleet-wide deployment.",
+      "sections": [
+        {
+          "title": "Perception Foundation Models",
+          "bullets": [
+            "Developed multimodal foundation models for autonomous-driving perception.",
+            "Applied auto-labeling to improve training-data quality and strengthen pedestrian and vehicle detection."
+          ]
+        },
+        {
+          "title": "Onboard Perception",
+          "bullets": [
+            "Developed Transformer-based onboard perception systems for autonomous driving.",
+            "Improved robustness in challenging driving scenarios and supported fleet-wide deployment."
+          ]
+        }
+      ],
       "url": "https://waymo.com/"
     },
     {
       "years": "2016–2022",
       "organization": "Carnegie Mellon University",
       "title": "Ph.D. · Computer Vision & Machine Learning",
-      "description": "Combined person re-identification, multi-view geometry, and optimization for joint 3D human pose estimation and camera calibration.",
-      "impact": "Focused on extending multi-person 3D pose estimation to uncalibrated camera networks beyond controlled laboratory settings (Thesis).",
-      "impact_links": {
-        "Thesis": "https://www.proquest.com/openview/d88a6415df2d38682018c44d88d0b151/1?pq-origsite=gscholar&cbl=18750&diss=y"
-      },
+      "sections": [
+        {
+          "title": "3D Human and Camera Pose Estimation",
+          "bullets": [
+            "Combined person re-identification and multi-view geometry for joint human-pose estimation and camera calibration in uncalibrated camera networks (Thesis)."
+          ],
+          "text_links": {
+            "Thesis": "https://www.proquest.com/openview/d88a6415df2d38682018c44d88d0b151/1?pq-origsite=gscholar&cbl=18750&diss=y"
+          }
+        },
+        {
+          "title": "Multi-Camera Person Association",
+          "bullets": [
+            "Developed visio-temporal attention for cross-camera person association, improving identity matching and generalization to non-overlapping views."
+          ]
+        }
+      ],
       "url": "https://www.cs.cmu.edu/~yxu2/"
     }
   ],
