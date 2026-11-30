@@ -4,6 +4,8 @@ Yan Xu’s personal website: selected research, visual experiments, and technica
 
 The homepage follows Bio, Recent Work, Experience, Demo, Selected Publications, and Tech Blog. Recent Work highlights individual contributions to model development; large project videos show results before the publication list. Blog content is currently marked Under Development.
 
+The homepage, navigation, and footer share a 1100px maximum width. Desktop bio text is 21px, Recent Work is about 19px, Experience is 18px, and publication metadata is 16px. Inner text columns expand with the page; mobile layouts retain readable type and stack media and text. Blog and CV reading pages keep their narrower 720px measure.
+
 ## Preview and publish
 
 Install [Quarto](https://quarto.org/docs/get-started/), then run:
