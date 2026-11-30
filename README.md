@@ -6,6 +6,8 @@ The homepage follows Bio, Experience, Demo, and Works. Each experience groups wo
 
 The homepage, navigation, and footer share a 1240px maximum width. Desktop bio text is 27px, Experience bullets are 24px, and publication metadata is 22px. The portrait is 320px on desktop, 240px on tablets, and 160px on phones. Mobile timelines place dates above each company so larger text and bullets use the available width. Blog and CV reading pages keep their narrower 720px measure.
 
+The site uses locally hosted Inter variable fonts for headings, body text, and dates, with 600-weight headings and 400-weight body text. Code retains a monospace font. Headings are deep charcoal (`#28323c`), body text is `#343a40`, and secondary text is `#626b73`; the white background and blue links are preserved. Font sources and the SIL Open Font License are in `assets/fonts/`.
+
 ## Preview and publish
 
 Install [Quarto](https://quarto.org/docs/get-started/), then run:

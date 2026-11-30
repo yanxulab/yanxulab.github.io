@@ -13,6 +13,7 @@ project:
     - CNAME
     - assets/site.js
     - assets/figure-viewer.js
+    - assets/fonts/
     - assets/*-preview.mp4
     - assets/*-poster.jpg
     - notebooks/*.ipynb
@@ -29,7 +30,7 @@ website:
     title: "Home"
     pinned: true
     background: "#ffffff"
-    foreground: "#20211e"
+    foreground: "#343a40"
     right:
       - href: index.qmd#experience
         text: Work
